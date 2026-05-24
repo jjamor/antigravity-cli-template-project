@@ -1,0 +1,8 @@
+# Antigravity CLI - Configuración Local
+.antigravitycli/
+
+# Archivos del Sistema / IDEs comunes (Opcional)
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
